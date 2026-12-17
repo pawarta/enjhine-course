@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>Untitled Project</title><meta name="title" content="Untitled Project"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Registrasi - Enjhine Online Courses</title>
+  <link rel="stylesheet" href="css/style.css">
+
+
+  <header>
+    <a href="index.html" class="brand">
+      <div class="brand-logo">e</div>
+      <div>
+        <h1>Enjhine</h1>
+        <p>Online Courses - Courses and Events</p>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-btn active">Form Registrasi</a>
+      <a href="member-login.html" class="nav-btn">Area Member</a>
+      <a href="admin-login.html" class="nav-btn">Login Admin</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2 style="text-align:center; color:var(--primary); margin-top:0;">FORMULIR REGISTRASI E-COURSE</h2>
+      <p style="text-align:center; color:var(--muted); font-size:13px; margin-bottom:20px;">
+        Lengkapi seluruh data di bawah ini untuk membuat akun peserta dan mengikuti kelas online Enjhine.
+      </p>
+
+      <div id="regSuccess" class="alert alert-success hidden">
+        <strong>Pendaftaran Berhasil!</strong> Akun member Anda sudah dibuat dengan status <b>PENDING</b>.
+        Silakan <a href="member-login.html"><b>Login ke Area Member</b></a> menggunakan email dan password Anda.
+      </div>
+
+      <form id="publicRegForm">
+        <div class="section-title">A. DATA AKUN</div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Nama Lengkap *</label>
+            <input type="text" id="pubNama" placeholder="Contoh: Budi Santoso, S.Kom." required="">
+          </div>
+          <div class="form-group">
+            <label>Alamat Email *</label>
+            <input type="email" id="pubEmail" placeholder="budi.santoso94@gmail.com" required="">
+          </div>
+          <div class="form-group">
+            <label>No. HP / WhatsApp *</label>
+            <input type="text" id="pubHp" placeholder="0812-3456-7890" required="">
+          </div>
+          <div class="form-group">
+            <label>Password / Kata Sandi *</label>
+            <input type="password" id="pubPass" placeholder="Minimal 6 karakter" minlength="6" required="">
+          </div>
+        </div>
+
+        <div class="section-title">B. PROFIL PESERTA</div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>NIK (Nomor Induk Kependudukan) *</label>
+            <input type="text" id="pubNik" maxlength="16" placeholder="16 digit NIK" required="">
+          </div>
+          <div class="form-group">
+            <label>Tempat, Tanggal Lahir *</label>
+            <input type="text" id="pubTtl" placeholder="Bandung, 24 Mei 1994" required="">
+          </div>
+          <div class="form-group">
+            <label>Jenis Kelamin *</label>
+            <div class="radio-group">
+              <label><input type="radio" name="pubJk" value="Laki-laki" checked=""> Laki-laki</label>
+              <label><input type="radio" name="pubJk" value="Perempuan"> Perempuan</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Pekerjaan / Status *</label>
+            <input type="text" id="pubKerja" placeholder="Karyawan Swasta / Mahasiswa" required="">
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Alamat Lengkap (Domisili) *</label>
+            <input type="text" id="pubAlamat" placeholder="Jl. Merdeka No. 45, Bandung" required="">
+          </div>
+          <div class="form-group">
+            <label>Instansi / Asal Sekolah / Perusahaan *</label>
+            <input type="text" id="pubInstansi" placeholder="PT Digital Nusantara Sejahtera" required="">
+          </div>
+        </div>
+
+        <div class="section-title">C. PILIHAN KURSUS &amp; PEMBAYARAN</div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label>Nama Program / Kursus yang Dipilih *</label>
+            <select id="pubKursus" required="">
+              <option value="Full-Stack Web Development Masterclass">Full-Stack Web Development Masterclass</option>
+              <option value="Digital Marketing &amp; SEO Strategy">Digital Marketing &amp; SEO Strategy</option>
+              <option value="UI/UX Design Fundamentals">UI/UX Design Fundamentals</option>
+              <option value="Data Science &amp; Python for Beginners">Data Science &amp; Python for Beginners</option>
+              <option value="Video Editing &amp; Motion Graphics">Video Editing &amp; Motion Graphics</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Pilihan Jadwal Kelas *</label>
+            <select id="pubJadwal" required="">
+              <option value="Fleksibel">Fleksibel / Self-paced</option>
+              <option value="Pagi">Pagi</option>
+              <option value="Siang">Siang</option>
+              <option value="Malam">Malam</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Metode Pembayaran *</label>
+            <select id="pubBayar" required="">
+              <option value="Transfer Bank">Transfer Bank</option>
+              <option value="E-Wallet">E-Wallet</option>
+              <option value="Kartu Kredit">Kartu Kredit</option>
+              <option value="Beasiswa">Gratis / Beasiswa</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Kode Referral / Kupon (Opsional)</label>
+            <input type="text" id="pubPromo" placeholder="Contoh: ENJHINEPROMO50">
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-top:10px;">
+          <label style="font-weight:400; display:flex; align-items:center; gap:8px;">
+            <input type="checkbox" style="width:auto;" required="">
+            Saya menyatakan bahwa semua data di atas adalah benar dan menyetujui Syarat &amp; Ketentuan Enjhine.
+          </label>
+        </div>
+
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:16px;">
+          <button type="submit" class="btn btn-primary">Kirim Pendaftaran E-Course</button>
+          <a href="member-login.html" class="btn btn-secondary">Sudah Punya Akun? Login Member</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>© 2026 Enjhine Online Courses - Courses and Events</footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById('publicRegForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const list = getParticipants();
+      const email = document.getElementById('pubEmail').value.trim();
+
+      if (list.some(item => item.email.toLowerCase() === email.toLowerCase())) {
+        alert('Email ini sudah terdaftar! Silakan gunakan email lain atau login sebagai member.');
+        return;
+      }
+
+      const jk = document.querySelector('input[name="pubJk"]:checked').value;
+      const nextNum = String(list.length + 1).padStart(3, '0');
+      const newEntry = {
+        id: 'MBR-2026-' + nextNum,
+        tanggal: '14 Des 2026',
+        nama: document.getElementById('pubNama').value.trim(),
+        email: email,
+        password: document.getElementById('pubPass').value,
+        hp: document.getElementById('pubHp').value.trim(),
+        nik: document.getElementById('pubNik').value.trim(),
+        ttl: document.getElementById('pubTtl').value.trim(),
+        jk: jk,
+        kerja: document.getElementById('pubKerja').value.trim(),
+        alamat: document.getElementById('pubAlamat').value.trim(),
+        instansi: document.getElementById('pubInstansi').value.trim(),
+        kursus: document.getElementById('pubKursus').value,
+        jadwal: document.getElementById('pubJadwal').value,
+        bayar: document.getElementById('pubBayar').value,
+        promo: document.getElementById('pubPromo').value.trim() || '- (Tanpa Promo)',
+        status: 'PENDING',
+        progress: 0
+      };
+
+      list.unshift(newEntry);
+      saveParticipants(list);
+      document.getElementById('publicRegForm').reset();
+      document.getElementById('regSuccess').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+
+
+<script src="./script.js"></script></body></html>
